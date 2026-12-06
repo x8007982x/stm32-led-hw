@@ -1,0 +1,11 @@
+*.uvguix.*
+*.axf
+*.hex
+*.o
+*.d
+*.crf
+*.lst
+*.map
+Debug/
+Objects/
+Listings/
